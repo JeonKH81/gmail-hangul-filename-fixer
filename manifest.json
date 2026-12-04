@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Gmail 한글 첨부파일명 보정",
+  "version": "0.1.0",
+  "description": "Gmail에 첨부하는 파일 이름을 NFC로 결합합니다. ZIP이나 외부 서버를 사용하지 않습니다.",
+  "content_scripts": [{
+    "matches": ["https://mail.google.com/*"],
+    "js": ["normalize.js"],
+    "run_at": "document_start",
+    "all_frames": true
+  }]
+}
